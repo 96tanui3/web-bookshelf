@@ -1,0 +1,161 @@
+.book {
+  position: relative;
+}
+
+.book-buttons {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+
+body {
+  margin-top: 50px;
+  font-family: sans-serif;
+  background: #EFE9E3;
+  color: #72685b;
+  text-align: center;
+}
+
+#bookshelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 120px);
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* .book {
+  position: relative;
+} */
+ .book {
+  transition: 0.25s ease;
+}
+
+.book:hover {
+  transform: translateY(-8px);
+}
+
+.book img {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+}
+
+.book-title {
+  font-size: 15px;
+}
+
+.book-buttons button {
+  font-size: 10px;
+}
+.book:hover .book-buttons {
+  opacity: 1;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: #F9F8F6;
+  padding: 20px;
+  width: 300px;
+  margin: 100px auto;
+}
+
+.modal button {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.modal button:hover {
+  background: #F9F8F6;
+}
+
+.modal input {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 8px 0;
+  font-size: 14px;
+  width: 100%;
+}
+
+input {
+  width: 100%;
+  margin: 5px 0;
+  padding: 5px;
+}
+
+#addBook {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: 0.2s;
+
+  padding: 14px 28px;   /* ←サイズ大きく */
+  font-size: 16px;  
+}
+
+#addBook:hover {
+  background: #F9F8F6;
+}
+
+/* スマホ対応 */
+@media (max-width: 600px) {
+
+  h1 {
+    font-size: 30px;
+  }
+
+  #addBook {
+    padding: 12px 20px;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  #bookshelf {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 10px;
+  }
+
+  .book img {
+    width: 100%;
+    height: auto;
+  }
+
+  .book-title {
+    font-size: 17px;
+  }
+
+  .modal-content {
+    width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+  }
+
+  .modal input {
+    font-size: 16px; /* ← iPhoneでズーム防止 */
+  }
+
+  .modal button {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+}

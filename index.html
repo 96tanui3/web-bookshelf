@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ウェブ本棚</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Web本棚</h1>
+
+<button id="addBook">＋ 本を追加</button>
+
+<div id="bookshelf"></div>
+
+
+<!-- 追加モーダル -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h2>本を追加</h2>
+    
+    <input type="text" id="title" placeholder="タイトル">
+    <input type="text" id="link" placeholder="リンクURL">
+    <input type="file" id="image">
+
+    <div class="modal-buttons">
+      <button id="save">作成</button>
+      <button id="cancel">キャンセル</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
